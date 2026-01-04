@@ -1,0 +1,117 @@
+body {
+	background-color: #FFF2E1;
+}
+
+nav {
+	background-color: #5D534A;
+	color: white;
+	display: flex;
+	padding: 15px 25px;	
+	justify-content: space-between;
+}
+nav a{
+	text-decoration: none;
+	color: white;
+}
+
+nav a:hover {
+	transition: 0.3s;
+	color: #E6DDC6;
+}
+
+.hero {
+	background-color: #E1C78F;
+	text-align: center;
+	padding: 50px 20px;
+}
+
+.produk-container {
+	display: flex;
+	justify-content: center;
+	gap: 45px;
+	padding: 10px 20px;
+	flex-wrap: wrap;
+}
+
+.minuman-container {
+	display: flex;
+	justify-content: center;
+	gap: 45px;
+	padding: 10px 20px;
+	flex-wrap: wrap;
+}
+.text {
+		text-align: center;
+		margin: 20px 20px;
+}
+.makanan {
+	text-align:center;
+	
+}
+.makanan a{
+	color: #5E454B;
+	justify-content:space-between;
+	padding: 35px 50px;
+}
+.makanan a:hover {
+	transition: 0.3s;
+	color: black;
+}
+
+.produk-card {
+	background-color: #EAD8C0;
+	width: 200px;
+	text-align: center;
+	border-radius: 10px;
+	padding: 10px 5px;
+	box-shadow: 1px 0px 3px;
+}
+
+.produk-card:hover {
+	transition: 0.3s;
+	background-color: #D6C7AE;
+}
+
+.produk-card h4{
+	color: green;
+}
+
+.produk-card button {
+	background-color: #D1BB9E;
+	padding: 3px 25px;
+	margin: 5px;
+}
+.produk-card button:hover {
+	transition: 0.3s;
+	background-color:#A79277;
+}
+hr {
+	margin: 100px
+}
+
+footer {
+	background-color: #FAE7C9;
+	text-align: center;
+	padding: 15px 10px;
+	border-radius: 5px;
+}
+
+footer input {
+	width: 80%;
+	padding: 10px;
+	border-radius: 5px;
+	margin: 3px;
+}
+footer textarea {
+	width: 100%;
+	padding: 10px;
+	border-radius: 5px;
+	margin: 3px;
+}
+
+footer button {
+	padding: 10px 15px;
+	width: 100px;
+	margin: 10px;
+	border-radius: 5px;
+}
